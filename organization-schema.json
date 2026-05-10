@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "NewsMediaOrganization",
+  "name": "Storify News",
+  "url": "https://www.storifynews.com",
+  "logo": "https://www.storifynews.com/logo.png",
+  "sameAs": [
+    "https://twitter.com/storifynews",
+    "https://www.facebook.com/storifynews",
+    "https://www.instagram.com/storifynews"
+  ]
+}
